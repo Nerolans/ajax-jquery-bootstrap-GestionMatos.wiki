@@ -1,6 +1,6 @@
 List of prbls to correct.
 - Make the first modal update with js when the second one is send successfully without refreshing the page.
-- Make the divList on the right individually clickable to sort everything accordingly.
+- Make the divList on the right individually clickable to sort everything accordingly. (Fixed)
 - Make everything sort with a big sort of parameters.
 - Make Ajax work better
 
