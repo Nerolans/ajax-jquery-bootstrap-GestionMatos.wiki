@@ -10,5 +10,6 @@
 ---TODO
 - export to csv/pdf (user makes choice)
 - maybe code an UI for the user to choose more accuratly what to export or not (to some extent)
+- modal go back to the modal who summon it (change id with jquery ??)
 
 
