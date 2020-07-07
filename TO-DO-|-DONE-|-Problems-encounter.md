@@ -5,6 +5,7 @@
   https://stackoverflow.com/questions/61815673/php-value-is-in-the-name-of-the-array/61816538#61816538
 - Make everything sort with a big sort of parameters. (search input done, sort by type done)
 - Bootstrap Dropdowwn menus won't work on the page even without modifications and it's driving me crazy (it seems that dropdown menu need poper.js to work and it needs to be include beetween jquery and bootstrap or won't work either)
+- Delete Type
 
 
 ---TODO
@@ -13,7 +14,6 @@
 - modal go back to the modal who summon it (change id with jquery ??)
 - the "I forgot my password" (mailto, and code sent by mail)
 - Contact Page
-- Delete Type
 - equipment sorting menu to be responsive
 
 
