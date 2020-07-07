@@ -1,4 +1,4 @@
----DONE
+---Problems DONE
 - Make the first modal update with js when the second one is send successfully without refreshing the page. (Fixed)
 - Make the divList on the right individually clickable to sort everything accordingly. (Fixed)
 - ajax was missing serialize to work with value. (Fixed)
