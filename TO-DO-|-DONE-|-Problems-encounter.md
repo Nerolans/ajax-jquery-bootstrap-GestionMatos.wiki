@@ -14,5 +14,6 @@
 - the "I forgot my password" (mailto, and code sent by mail)
 - Contact Page
 - equipment sorting menu to be responsive
+- see everythng with client (at the very end)
 
 
