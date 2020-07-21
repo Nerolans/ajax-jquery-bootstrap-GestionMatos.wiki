@@ -15,6 +15,6 @@
 - Contact Page
 - "Sorting by" option
 - equipment sorting menu to be responsive
-- see everythng with client (at the very end)
+- see everything with client (at the very end)
 
 
