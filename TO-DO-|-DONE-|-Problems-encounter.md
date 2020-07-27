@@ -7,11 +7,11 @@
 - Bootstrap Dropdowwn menus won't work on the page even without modifications and it's driving me crazy (it seems that dropdown menu need poper.js to work and it needs to be include beetween jquery and bootstrap or won't work either)
 - Delete Type
 - modal go back to the modal who summon it
+- the "I forgot my password" (mailto, and code sent by mail)
 
 
 ---TODO
 - export to csv/pdf (user makes choice) (better sorting) (maybe code an UI for the user to choose more accuratly what to export or not (to some extent))
-- the "I forgot my password" (mailto, and code sent by mail)
 - Contact Page
 - "Sorting by" option
 - equipment sorting menu to be responsive
