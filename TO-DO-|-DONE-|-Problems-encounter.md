@@ -13,7 +13,6 @@
 ---TODO
 - export to csv/pdf (user makes choice) (better sorting) (maybe code an UI for the user to choose more accuratly what to export or not (to some extent))
 - "Sorting by" option
-- bug rebus edit and then adding columns, add equipment and then adding column, edit equipment and then 
 - equipment sorting menu to be responsive
 - see everything with client (at the very end)
 
