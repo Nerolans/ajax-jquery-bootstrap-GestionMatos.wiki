@@ -9,11 +9,12 @@
 - modal go back to the modal who summon it
 - the "I forgot my password" (mailto, and code sent by mail)
 - Contact Page
+- "Sorting by" option
 
 ---TODO
-- export to csv/pdf (user makes choice) (better sorting) (maybe code an UI for the user to choose more accuratly what to export or not (to some extent))
-- "Sorting by" option
+- export to csv/pdf (user makes choice) (better sorting) (maybe code an UI for the user to choose more accuratly what to export or not (to some extent)) 
 - equipment sorting menu to be responsive
 - see everything with client (at the very end)
+-can add multiple controls of an equipment
 
 
